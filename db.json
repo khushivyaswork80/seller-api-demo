@@ -1,0 +1,46 @@
+{
+  "sellers": [
+    {
+      "id": 101,
+      "name": "ABC Electronics",
+      "status": "Active",
+      "city": "Mumbai"
+    },
+    {
+      "id": 102,
+      "name": "XYZ Mobiles",
+      "status": "Pending",
+      "city": "Delhi"
+    },
+    {
+      "id": 103,
+      "name": "Tech World",
+      "status": "Rejected",
+      "city": "Bangalore"
+    }
+  ],
+
+  "orders": [
+    {
+      "id": 1001,
+      "sellerId": 101,
+      "product": "Laptop",
+      "quantity": 2,
+      "status": "Delivered"
+    },
+    {
+      "id": 1002,
+      "sellerId": 102,
+      "product": "Mobile",
+      "quantity": 5,
+      "status": "Pending"
+    },
+    {
+      "id": 1003,
+      "sellerId": 101,
+      "product": "Headphones",
+      "quantity": 10,
+      "status": "Shipped"
+    }
+  ]
+}
